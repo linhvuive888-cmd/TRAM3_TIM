@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trạm 3: Mật Mã Thanh Xuân</title>
+    <style>
+        :root {
+            --primary-blue: #0056b3;
+            --accent-yellow: #ffeb3b;
+        }
+
+        body {
+            margin: 0; padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #1a1a1a;
+            display: flex; justify-content: center; align-items: center; min-height: 100vh;
+        }
+
+        .game-container {
+            width: 100%; max-width: 450px; height: 95vh;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1523050335392-938511794214?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover; background-position: center;
+            position: relative; border-radius: 20px; overflow-y: auto;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+            display: flex; flex-direction: column; color: white;
+            border: 3px solid rgba(255,255,255,0.1);
+        }
+
+        .header { text-align: center; padding: 20px 15px 5px; }
+        
+        .requirement {
+            font-size: 0.9rem; color: #fff;
+            background: rgba(0, 0, 0, 0.5); padding: 15px;
+            border-radius: 12px; margin: 10px 15px; 
+            border-left: 6px solid var(--accent-yellow);
+            line-height: 1.5; text-align: left;
+        }
+
+        .puzzle-section {
+            padding: 5px 15px; text-align: center;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .puzzle-image {
+            width: 100%; border-radius: 10px; border: 3px solid white;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+        }
+
+        .footer-note { 
+            padding: 15px; text-align: center; font-size: 0.8rem; 
+            opacity: 0.9; background: rgba(0,0,0,0.4);
+            letter-spacing: 1px;
+        }
+
+        /* Tùy chỉnh thanh cuộn */
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-thumb { background: var(--accent-yellow); border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="game-container">
+    <div class="header">
+        <h1 style="margin:0; font-size: 1.8rem;">MẬT THƯ ❤</h1>
+        <p style="color: var(--accent-yellow); font-weight: bold; margin-top: 5px; letter-spacing: 1px;">TRẠM 3: MẬT MÃ THANH XUÂN (30 điểm)</p>
+    </div>
+
+    <div class="requirement">
+        <b>📝 NHIỆM VỤ CỦA ĐỘI:</b><br>
+        1. Tìm <b>8 từ khóa</b> ẩn giấu trong ô chữ bên dưới (2.5đ/từ).<br>
+        2. Nhập từng từ khóa tìm được vào 8 ô trống trên <b>App hệ thống</b>.<br>
+        3. Sắp xếp 8 từ đó thành một câu có nghĩa và nhập vào ô đáp án cuối cùng trên App (10đ/câu) để nhận <b>Manh mối 3</b>.
+    </div>
+
+    <div class="puzzle-section">
+        <p style="font-size: 1rem; font-weight: bold; margin-bottom: 10px; color: var(--accent-yellow);">🔍 Ô CHỮ BÍ MẬT</p>
+        <img src="ochubimat.jpg" alt="Ô chữ bí mật" class="puzzle-image">
+    </div>
+
+    <div class="footer-note">Đoàn trường THPT Đakrông - Khơi nguồn giấc mơ số</div>
+</div>
+
+</body>
+</html>
